@@ -1,0 +1,20 @@
+# The .idea folder files also can be added here if desired
+bin/
+.classpath
+.settings/
+.project
+out/
+*.iml
+.idea/
+
+# Resultats et donnees (trop gros, regenerables)
+results/
+output/
+data/
+backups/
+python_dqn/backup_*/
+
+# Fichiers temporaires
+__pycache__/
+*.log
+.DS_Store

@@ -1,0 +1,5 @@
+module_name,ram_mb,mips,size
+clientModule,128,150,100
+mService1,512,250,200
+mService2,512,350,200
+mService3,2048,450,1000
